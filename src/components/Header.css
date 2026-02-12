@@ -1,0 +1,120 @@
+/* ===============================
+   GLOBAL OFFSET FOR FIXED HEADER
+================================ */
+body {
+  padding-top: 40px;   /* pushes content below header */
+}
+
+/* ===============================
+   HEADER BAR
+================================ */
+.app-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+
+  height: 60px;
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 24px;
+
+  background: linear-gradient(135deg,#7ce8e8,#474d56,#020617);
+  backdrop-filter: blur(10px);
+
+  z-index: 1000;
+
+  box-shadow:
+    0 6px 20px rgba(0,0,0,0.6),
+    0 0 20px rgba(59,130,246,0.6);
+
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+/* ===============================
+   NAV
+================================ */
+.app-nav {
+  display: flex;
+  gap: 14px;
+}
+
+/* ===============================
+   LINKS
+================================ */
+.nav-link {
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 10px;
+
+  color: #e5e7eb;
+  font-weight: 500;
+  font-size: 14px;
+
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.12);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+/* Hover */
+.nav-link:hover {
+  background: linear-gradient(135deg,#2563eb,#22c55e);
+  color: white;
+
+  transform: translateY(-2px) scale(1.05);
+
+  box-shadow:
+    0 6px 20px rgba(37,99,235,0.6),
+    0 0 12px rgba(34,197,94,0.6);
+}
+
+/* Active */
+.nav-link.active {
+  background: linear-gradient(135deg,#f97316,#facc15);
+  color: black;
+  font-weight: 600;
+
+  box-shadow:
+    0 0 15px rgba(250,204,21,0.8),
+    inset 0 0 10px rgba(255,255,255,0.6);
+}
+
+/* ===============================
+   SMALL SCREEN WRAP
+================================ */
+@media (max-width: 900px) {
+  .app-nav {
+    flex-wrap: wrap;
+  }
+}
+/* LOGO AREA */
+.logo-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-box img {
+  height: 76px;
+  width: auto;
+  transition: transform 0.25s ease;
+}
+
+.logo-box img:hover {
+  transform: scale(1.08);
+}
+
+
+.app-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: white;
+  letter-spacing: 0.5px;
+}

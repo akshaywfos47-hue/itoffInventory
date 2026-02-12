@@ -1,0 +1,50 @@
+export function getAvailableInventory() {
+  // ✅ Later this function will read from Excel and return the same format
+  return [
+    {
+      internalMaterialCode: "MAT001",
+      specification: "Bolt M10",
+      consumable: "Yes",
+      oem: "ABC",
+      uom: "Nos",
+      qty: 120,
+      minStockQty: 20,
+      description: "Steel Bolt",
+      materialType: "Hardware",
+      identifiedSupplier: "Supplier A",
+      oemPartNumber: "OEM-111",
+      expiryDate: "2027-12-31",
+      batchNumber: "BATCH-1001",
+    },
+    {
+      internalMaterialCode: "MAT002",
+      specification: "Nut M10",
+      consumable: "Yes",
+      oem: "XYZ",
+      uom: "Nos",
+      qty: 50,
+      minStockQty: 30,
+      description: "Steel Nut",
+      materialType: "Hardware",
+      identifiedSupplier: "Supplier B",
+      oemPartNumber: "OEM-222",
+      expiryDate: "2028-05-30",
+      batchNumber: "BATCH-1002",
+    },
+    {
+      internalMaterialCode: "MAT001",
+      specification: "Bolt M10",
+      consumable: "Yes",
+      oem: "ABC",
+      uom: "Nos",
+      qty: 120,
+      minStockQty: 20,
+      description: "Steel Bolt",
+      materialType: "Hardware",
+      identifiedSupplier: "Supplier A",
+      oemPartNumber: "OEM-111",
+      expiryDate: "2027-12-31",
+      batchNumber: "BATCH-1001",
+    }
+  ];
+}

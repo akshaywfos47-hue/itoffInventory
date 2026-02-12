@@ -1,0 +1,132 @@
+/* ============================
+   PAGE
+============================ */
+
+.card-page {
+  padding: 20px;
+  background: #f3f6fb;
+}
+
+/* ============================
+   GRID OF CARDS
+============================ */
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+
+/* ============================
+   CARD CONTAINER
+============================ */
+
+.material-card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 380px;   /* 👈 keeps card small */
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.material-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 22px rgba(0,0,0,0.15);
+}
+
+/* ============================
+   TITLE
+============================ */
+
+.material-card h2 {
+  grid-column: span 2;
+  text-align: center;
+  font-size: 16px;
+  color: #1e3a8a;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 6px;
+  margin-bottom: 6px;
+}
+
+/* ============================
+   FIELD BOX
+============================ */
+
+.material-card p {
+  background: #f7f9fc;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 13px;
+  line-height: 1.4;
+  box-shadow: inset 0 0 0 1px #dbe2f0;
+
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+/* Label inside box */
+.material-card p b {
+  display: block;
+  font-size: 11px;
+  color: #666;
+  margin-bottom: 2px;
+}
+
+/* ============================
+   TOTAL QTY HIGHLIGHT
+============================ */
+
+.material-card p:nth-child(6) {
+  background: #e8f5e9;
+  box-shadow: inset 0 0 0 1px #81c784;
+  font-weight: 600;
+}
+
+/* ============================
+   BATCH SECTION FULL WIDTH
+============================ */
+
+.material-card hr,
+.material-card label,
+.material-card select,
+.material-card p:last-of-type,
+.material-card p:nth-last-of-type(2) {
+  grid-column: span 2;
+}
+
+/* ============================
+   DROPDOWN
+============================ */
+
+.material-card select {
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: #fff;
+  font-size: 13px;
+}
+
+/* ============================
+   MOBILE
+============================ */
+
+@media (max-width: 600px) {
+  .material-card {
+    grid-template-columns: 1fr;
+    max-width: 100%;
+  }
+
+  .material-card h2,
+  .material-card p,
+  .material-card label,
+  .material-card select {
+    grid-column: span 1;
+  }
+}

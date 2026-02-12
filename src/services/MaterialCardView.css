@@ -1,0 +1,120 @@
+/* ===============================
+   PAGE
+================================ */
+.card-page {
+  padding: 20px;
+  background: #f4f6f9;
+}
+
+/* ===============================
+   GRID
+================================ */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+  gap: 22px;
+}
+
+/* ===============================
+   CARD
+================================ */
+.material-card {
+  background: #ffffff;
+  padding: 14px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  transition: 0.25s ease;
+}
+
+.material-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 26px rgba(0,0,0,0.22);
+}
+
+.material-card h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #1976d2;
+}
+
+/* ===============================
+   INFO GRID (2 COLUMNS)
+================================ */
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+/* ===============================
+   FIELD BOX
+================================ */
+.field-box {
+  background: #f8faff;
+  border: 1px solid #d9e2ef;
+  border-radius: 8px;
+  padding: 6px 8px;
+}
+
+.field-box b {
+  display: block;
+  font-size: 14px;
+color: #7a1f1f;    /* dark brown */
+  font-weight: 700;
+}
+
+
+
+.field-box span {
+  font-size: 14px;
+  font-weight: 500;
+  color: #222;
+
+  white-space: normal;       /* allow multiple lines */
+  word-break: break-word;   /* break long words */
+  line-height: 1.4;
+}
+
+
+/* ===============================
+   DIVIDER
+================================ */
+.material-card hr {
+  margin: 10px 0;
+  border: none;
+  border-top: 1px solid #ddd;
+}
+
+/* ===============================
+   DROPDOWN
+================================ */
+.material-card label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.material-card select {
+  width: 100%;
+  margin-top: 4px;
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #bbb;
+}
+
+/* ===============================
+   BATCH ROW
+================================ */
+.batch-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.card-page h1 {
+  text-align: center;      /* center text */
+  margin-top: 25px;        /* space from header */
+  margin-bottom: 25px;     /* space before cards */
+  color: #1e293b;
+  font-size: 26px;
+}

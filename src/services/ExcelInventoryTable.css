@@ -1,0 +1,124 @@
+/* ===========================
+   CONTAINER
+=========================== */
+
+.inv-table-container {
+  padding: 20px;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+
+
+.inv-table-header {
+  display: flex;
+  justify-content: center;      /* CENTER HORIZONTALLY */
+  align-items: center;
+  gap: 20px;                    /* SPACE BETWEEN TEXT & BUTTON */
+  margin-top: 25px;             /* TOP SPACE */
+  margin-bottom: 25px;          /* BOTTOM SPACE */
+}
+
+
+.inv-table-header h2 {
+  margin: 0;
+}
+
+.inv-table-header button {
+  background: #0ea5e9;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.inv-table-header button:hover {
+  background: #0284c7;
+}
+
+/* ===========================
+   TABLE WRAPPER
+=========================== */
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+/* ===========================
+   TABLE
+=========================== */
+
+.inv-table {
+  width: 100%;
+  border-collapse: separate;   /* IMPORTANT */
+  border-spacing: 10px;        /* SPACE BETWEEN BOXES */
+  background: transparent;
+}
+
+/* ===========================
+   HEADER CELLS AS BOX
+=========================== */
+
+.inv-table th {
+  background: #1e293b;
+  color: white;
+  padding: 12px;
+  text-align: left;
+  border-radius: 10px;
+
+  box-shadow: 0 4px 8px rgba(0,0,0,0.25);
+}
+
+/* ===========================
+   BODY CELLS AS BOX
+=========================== */
+
+.inv-table td {
+  background: white;
+  padding: 12px;
+  font-size: 14px;
+
+  border-radius: 10px;
+
+  box-shadow:
+    0 2px 6px rgba(0,0,0,0.12),
+    inset 0 1px 0 rgba(255,255,255,0.6);
+}
+
+/* ===========================
+   ROW HOVER EFFECT
+=========================== */
+
+.inv-table tr:hover td {
+  transform: translateY(-2px);
+  box-shadow:
+    0 6px 14px rgba(0,0,0,0.18),
+    inset 0 1px 0 rgba(255,255,255,0.6);
+}
+
+/* ===========================
+   STOCK COLORS
+=========================== */
+
+.low-stock {
+  color: red;
+  font-weight: bold;
+}
+
+.ok-stock {
+  color: green;
+  font-weight: bold;
+}
+
+/* ===========================
+   NO DATA
+=========================== */
+
+.no-data {
+  text-align: center;
+  color: gray;
+  padding: 20px;
+}

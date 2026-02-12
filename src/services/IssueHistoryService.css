@@ -1,0 +1,101 @@
+/* ===========================
+   CONTAINER
+=========================== */
+
+.history-container {
+  padding: 20px;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.history-header {
+  margin-bottom: 15px;
+  margin-top: 10px;
+  text-align: center;
+}
+
+
+.history-header h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+/* ===========================
+   TABLE WRAPPER
+=========================== */
+
+.history-table-wrapper {
+  overflow-x: auto;
+}
+
+/* ===========================
+   TABLE
+=========================== */
+
+.history-table {
+  width: 100%;
+  border-collapse: collapse;   /* NORMAL TABLE */
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+}
+
+/* ===========================
+   HEADER CELLS
+=========================== */
+
+.history-table th {
+  background: #1e293b;
+  color: white;
+  padding: 10px;
+  font-size: 14px;
+  text-align: left;
+  border: 1px solid #334155;
+}
+
+/* ===========================
+   BODY CELLS
+=========================== */
+
+.history-table td {
+  padding: 10px;
+  font-size: 13px;
+  color: #111827;
+  border: 1px solid #e5e7eb;
+}
+
+/* ===========================
+   ROW HOVER
+=========================== */
+
+.history-table tbody tr:hover {
+  background: #f1f5f9;
+}
+
+/* ===========================
+   LOADING / EMPTY TEXT
+=========================== */
+
+.history-container p {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #475569;
+}
+
+/* ===========================
+   NO DATA CELL
+=========================== */
+
+.no-data {
+  text-align: center;
+  padding: 20px;
+  color: gray;
+  font-size: 14px;
+}

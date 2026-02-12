@@ -1,0 +1,157 @@
+/* ===============================
+   PAGE BACKGROUND
+================================ */
+.admin-container {
+  padding: 40px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eef2ff, #ecfeff);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ===============================
+   TITLE
+================================ */
+.admin-container h2 {
+  font-size: 26px;
+  margin-bottom: 25px;
+  color: #0f172a;
+}
+
+/* ===============================
+   SLIP SEARCH BAR
+================================ */
+.row {
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.row input {
+  flex: 1;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #c7d2fe;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.row input:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99,102,241,0.25);
+}
+
+/* ===============================
+   MAIN CARD
+================================ */
+.card {
+  width: 100%;
+  max-width: 520px;
+  background: white;
+  border-radius: 16px;
+  padding: 25px 22px;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 20px 45px rgba(0,0,0,0.22);
+}
+
+/* ===============================
+   INFO ROWS
+================================ */
+.card p {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 6px 0;
+  margin: 0;
+  font-size: 14px;
+  color: #334155;
+  border-bottom: 1px dashed #e5e7eb;
+}
+
+.card p b {
+  color: #0f172a;
+}
+
+/* ===============================
+   INPUT FIELD
+================================ */
+.card input {
+  width: 100%;
+  margin-top: 18px;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #c7d2fe;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.card input:focus {
+  outline: none;
+  border-color: #22c55e;
+  box-shadow: 0 0 0 3px rgba(34,197,94,0.25);
+}
+
+/* ===============================
+   ISSUE BUTTON
+================================ */
+.card button {
+  margin-top: 18px;
+  width: 100%;
+  padding: 13px;
+  border-radius: 12px;
+  background: linear-gradient(135deg,#22c55e,#16a34a);
+  color: white;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.25s ease,
+              box-shadow 0.25s ease;
+}
+
+.card button:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 25px rgba(34,197,94,0.45);
+}
+
+/* ===============================
+   MESSAGE TEXT
+================================ */
+.admin-container p {
+  margin-top: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.history-btn {
+  margin-top: 10px;
+  width: 50%;
+  padding: 12px;
+  border-radius: 12px;
+
+  background: linear-gradient(135deg,#6366f1,#4f46e5);
+  color: white;
+  border: none;
+
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.history-btn:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(79,70,229,0.45);
+}

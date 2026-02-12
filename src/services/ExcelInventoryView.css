@@ -1,0 +1,72 @@
+.excel-inv-container {
+  padding: 20px;
+}
+
+.excel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.excel-header h2 {
+  margin: 0;
+}
+
+.excel-header button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.excel-header button:hover {
+  background: #1d4ed8;
+}
+
+.excel-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.excel-card {
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease;
+}
+
+.excel-card:hover {
+  transform: translateY(-4px);
+}
+
+.excel-card h3 {
+  margin-top: 0;
+  color: #2563eb;
+}
+
+.excel-card p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.low-stock {
+  color: red;
+  font-weight: bold;
+  margin-left: 6px;
+}
+
+.ok-stock {
+  color: green;
+  font-weight: bold;
+  margin-left: 6px;
+}
+
+.no-data {
+  text-align: center;
+  color: gray;
+}

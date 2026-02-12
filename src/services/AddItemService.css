@@ -1,0 +1,223 @@
+/* ===============================
+   PAGE CONTAINER
+================================ */
+.add-item-container {
+  margin: 0px auto;
+  padding: 30px;
+  max-width: 1100px;
+
+  background: linear-gradient(145deg,#ffffff,#f4f7fb);
+  border-radius: 18px;
+
+  box-shadow:
+    0 15px 40px rgba(0,0,0,0.12),
+    inset 0 0 0 1px rgba(0,0,0,0.04);
+
+  color: #1f2937;
+  animation: fadeIn 0.6s ease;
+}
+
+/* ===============================
+   TITLE
+================================ */
+.add-item-container h2 {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 22px;
+  letter-spacing: 0.5px;
+  color: #0f172a;
+}
+
+/* ===============================
+   SUCCESS MESSAGE
+================================ */
+.success-msg {
+  background: linear-gradient(135deg,#22c55e,#86efac);
+  color: #064e3b;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 18px;
+  text-align: center;
+  font-weight: bold;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+/* ===============================
+   GRID
+================================ */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+/* ===============================
+   INPUT BOX CARD
+================================ */
+.input-box {
+  background: #ffffff;
+  padding: 12px;
+  border-radius: 12px;
+
+  box-shadow:
+    0 4px 14px rgba(0,0,0,0.12);
+
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.input-box:hover {
+  transform: translateY(-4px) scale(1.01);
+  box-shadow: 0 10px 26px rgba(0,0,0,0.18);
+}
+
+/* ===============================
+   LABEL
+================================ */
+.input-box label {
+  font-size: 13px;
+  color: #2563eb;
+  margin-bottom: 4px;
+  display: block;
+  font-weight: 600;
+}
+
+/* ===============================
+   INPUT / SELECT
+================================ */
+.input-box input,
+.input-box select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+
+  background: #f9fafb;
+  color: #111827;
+
+  border: 1px solid #d1d5db;
+  outline: none;
+
+  font-size: 14px;
+
+  transition: border 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+.input-box input:focus,
+.input-box select:focus {
+  background: #ffffff;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59,130,246,0.25);
+}
+
+/* ===============================
+   READONLY FIELD
+================================ */
+.input-box input[readonly] {
+  background: #eef2ff;
+  color: #4338ca;
+  font-weight: 600;
+}
+
+/* ===============================
+   ERROR
+================================ */
+.input-error {
+  border-color: #ef4444 !important;
+}
+
+.error-text {
+  color: #dc2626;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+/* ===============================
+   BUTTON ROW
+================================ */
+.btn-row {
+  margin-top: 26px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* ===============================
+   SAVE BUTTON
+================================ */
+#saveBtn {
+  background: linear-gradient(135deg,#3b82f6,#06b6d4);
+  border: none;
+  padding: 14px 36px;
+  border-radius: 14px;
+
+  font-size: 15px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+
+  box-shadow: 0 10px 22px rgba(59,130,246,0.4);
+
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+#saveBtn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 14px 30px rgba(59,130,246,0.55);
+}
+
+/* ===============================
+   CLEAR BUTTON
+================================ */
+.btn-row button[type="button"] {
+  background: white;
+  border: 2px solid #3b82f6;
+
+  padding: 14px 28px;
+  border-radius: 14px;
+
+  font-size: 14px;
+  color: #2563eb;
+  cursor: pointer;
+
+  transition: background 0.25s, transform 0.25s, color 0.25s;
+}
+
+.btn-row button[type="button"]:hover {
+  background: #eff6ff;
+  transform: translateY(-2px);
+}
+
+/* ===============================
+   ANIMATION
+================================ */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* two fields in same row */
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}

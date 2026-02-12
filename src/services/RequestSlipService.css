@@ -1,0 +1,158 @@
+.request-container {
+  padding: 30px;
+  background: linear-gradient(120deg,#e0f2fe,#f0fdf4);
+  min-height: 100vh;
+}
+
+.title {
+  text-align: center;
+  font-size: 28px;
+  color: #1e293b;
+  margin-bottom: 20px;
+}
+
+.form-card {
+  background: white;
+  max-width: 900px;
+  margin: auto;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.form-card:hover {
+  transform: translateY(-4px);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 16px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #334155;
+}
+
+input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #cbd5f5;
+  transition: all 0.2s ease;
+}
+
+input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px #bfdbfe;
+  outline: none;
+  transform: translateY(-1px);
+}
+
+/* BUTTONS */
+
+.btn-row {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.generate-btn {
+  background: #22c55e;
+  color: white;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.generate-btn:hover {
+  background: #16a34a;
+  transform: scale(1.05);
+}
+
+.clear-btn {
+  background: #ef4444;
+  color: white;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.clear-btn:hover {
+  background: #dc2626;
+  transform: scale(1.05);
+}
+
+/* MESSAGES */
+
+.error {
+  color: red;
+  text-align: center;
+}
+
+.success {
+  color: green;
+  text-align: center;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* ---------------- PRINT ---------------- */
+
+#print-slip {
+  display: none;
+}
+
+.center {
+  text-align: center;
+}
+
+.slip-row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.sign-row {
+  margin-top: 40px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.sign-row div {
+  width: 40%;
+  border-top: 1px solid black;
+  text-align: center;
+  padding-top: 8px;
+}
+
+@media print {
+
+  body * {
+    visibility: hidden;
+  }
+
+  #print-slip,
+  #print-slip * {
+    visibility: visible;
+  }
+
+  #print-slip {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    display: block;
+  }
+
+}

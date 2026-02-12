@@ -1,0 +1,21 @@
+/* ✅ full page background */
+.add-material-page {
+  min-height: 100vh;
+  padding-top: 80px; /* header fixed height adjust */
+  padding-left: 20px;
+  padding-right: 20px;
+
+  background: white; /* page background */
+}
+
+/* ✅ center content */
+.add-material-container {
+  max-width: 1200px; /* keep UI centered */
+  margin: 0 auto;    /* center horizontally */
+}
+
+/* title style */
+.add-material-title {
+  color: white;
+  margin-bottom: 10px;
+}

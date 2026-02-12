@@ -1,0 +1,19 @@
+/* full app background */
+body {
+  margin: 0;
+  background: #000; /* black theme */
+  font-family: Arial, sans-serif;
+}
+
+/* main content area below header */
+.app-content {
+  padding-top: 60px; /* same as header height */
+  min-height: 100vh;
+}
+
+/* screen margin container */
+.page-container {
+  padding: 20px;           /* ✅ margin around whole screen */
+  max-width: 1200px;       /* ✅ professional look */
+  margin: 0 auto;          /* ✅ center content */
+}

@@ -1,0 +1,73 @@
+{
+  "name": "itoff-inventory",
+  "productName": "ITOFF Inventory",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+
+  "main": "electron/main.cjs",
+
+  "scripts": {
+    "dev": "vite",
+    "preview": "vite preview",
+
+    "electron": "electron electron/main.cjs",
+    "desktop": "concurrently \"npm run dev\" \"npm run electron\"",
+
+     "build": "vite build && electron-builder"
+  },
+
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.12.0",
+    "xlsx": "^0.18.5"
+  },
+
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/react": "^19.2.5",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "concurrently": "^9.2.1",
+    "electron": "^40.0.0",
+    "electron-builder": "^24.13.3",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "globals": "^16.5.0",
+    "vite": "^7.2.4"
+  },
+
+ "build": {
+  "asar": true,
+  "compression": "maximum",
+
+  "appId": "com.itoff.inventory",
+  "productName": "ITOFF Inventory",
+
+  "files": [
+    "dist/**",
+    "electron/**",
+    "node_modules/**",
+    "package.json"
+  ],
+
+  
+
+  "win": {
+    "target": "nsis",
+    "icon": "electron/assets/ITOFF_logo.png"
+  },
+
+  "nsis": {
+    "oneClick": false,
+    "perMachine": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "ITOFF Inventory"
+  }
+}
+
+}
