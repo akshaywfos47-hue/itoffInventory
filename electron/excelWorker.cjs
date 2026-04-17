@@ -1,4 +1,5 @@
 const XLSX = require("xlsx");
+const { roundByUOM } = require("./utils/rounding.cjs");
 
 /* ===============================
    ADD MATERIAL MASTER
@@ -28,7 +29,11 @@ function addMaterialMaster(excelPath, formData) {
     oem: formData.oem,
     oemPartNumber: formData.oemPartNumber,
     consumable: formData.consumable,
-    totalQty: Number(formData.qty)
+    totalQty: roundByUOM(
+  formData.qty,
+  formData.uom
+)
+
   });
 
   wb.Sheets["MaterialMaster"] =
@@ -55,7 +60,7 @@ function addBatchStock(excelPath, formData) {
   batchRows.push({
     materialCode: materialCode,
     batchNumber: formData.batchNumber,
-    qty: Number(formData.qty),
+    qty: roundByUOM(formData.qty, formData.uom),
     expiryDate: formData.expiryDate,
     createdAt: new Date().toISOString()
   });
@@ -77,7 +82,11 @@ function addBatchStock(excelPath, formData) {
   );
 
   if (material) {
-    material.totalQty = totalQty;
+    material.totalQty = roundByUOM(
+  totalQty,
+  material.uom
+);
+
   }
 
   wb.Sheets["MaterialMaster"] =

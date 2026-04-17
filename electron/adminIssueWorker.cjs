@@ -1,13 +1,14 @@
 const XLSX = require("xlsx");
 const { writeSheetWithHeaders } = require("./utils.cjs");
+const { roundByUOM } = require("./utils/rounding.cjs");
 
 
-/* ===============================
-   ROUND TO 3 DECIMALS
-================================ */
-function round3(num) {
-  return Math.round(num * 1000) / 1000;
-}
+// /* ===============================
+//    ROUND TO 3 DECIMALS // commented because this logic is added in utils/rounding.cjs file
+// ================================ */
+// function round3(num) {
+//   return Math.round(num * 1000) / 1000;
+// }
 
 /* ===============================
    ADMIN ISSUE STOCK USING SLIP
@@ -60,7 +61,7 @@ function adminIssueStock(excelPath, slipNumber, issuedQty) {
         (a, b) => new Date(a.expiryDate) - new Date(b.expiryDate)
       );
 
-  let remaining = round3(Number(issuedQty));
+  let remaining = Number(issuedQty);
   const allocations = [];
 
   for (const b of batches) {
@@ -68,7 +69,8 @@ function adminIssueStock(excelPath, slipNumber, issuedQty) {
     if (remaining === 0) break;
 
     const take =
-      Math.min(round3(Number(b.qty)), remaining);
+      Math.min(Number(b.qty), remaining);
+      
 
     allocations.push({
       batchNumber: b.batchNumber,
@@ -77,8 +79,16 @@ function adminIssueStock(excelPath, slipNumber, issuedQty) {
     });
 
     // ✅ rounded subtraction
-    b.qty = round3(Number(b.qty) - take);
-    remaining = round3(remaining - take);
+    b.qty = roundByUOM(
+  Number(b.qty) - take,
+  b.uom
+);
+
+remaining = roundByUOM(
+  remaining - take,
+  slip.uom
+);
+
   }
 
   if (remaining > 0)
@@ -87,14 +97,18 @@ function adminIssueStock(excelPath, slipNumber, issuedQty) {
   /* ---------- Update BatchStock ---------- */
 
   const updatedBatchRows =
-    batchRows.filter(b => round3(Number(b.qty)) > 0);
+    batchRows.filter(b => Number(b.qty) > 0)
+
 
   /* ---------- Update Master TotalQty ---------- */
 
-  const newTotal =
-    updatedBatchRows
-      .filter(b => b.materialCode === materialCode)
-      .reduce((s, b) => round3(s + Number(b.qty)), 0);
+  const total =
+  updatedBatchRows
+    .filter(b => b.materialCode === materialCode)
+    .reduce((s, b) => s + Number(b.qty), 0);
+
+const newTotal = roundByUOM(total, slip.uom);
+
 
   const mat =
     masterRows.find(m => m.materialCode === materialCode);
@@ -123,7 +137,7 @@ function adminIssueStock(excelPath, slipNumber, issuedQty) {
     purpose: slip.purpose,
     requestedBy: slip.requestedBy,
     issueDateTime: new Date().toISOString(),
-    issuedQty: issuedQty,
+    issuedQty: roundByUOM(issuedQty, slip.uom),
     batchDetails
   });
 
